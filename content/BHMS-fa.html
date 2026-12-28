@@ -554,6 +554,121 @@ html[data-theme="dark"] .themebtn .ico-moon{display:block}
   .themebtn .tx-full{display:none}
 }
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==LAB2:CSS== */
+/* ===== real lab (slide 18) ===== */
+#lab2{font-size:12.5px}
+.l2 :is(button,select,input,label){font-family:inherit}
+#lab2 [hidden]{display:none !important}
+#lab2 .l2-setup{display:block}
+#lab2 .l2-two{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:14px;align-items:start}
+#lab2 .l2-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px 16px}
+#lab2 .l2-prev{border:1px solid var(--line);border-radius:12px;background:var(--w022,rgba(255,255,255,.03));padding:8px 10px 6px}
+#lab2 #l2pv{display:block;width:100%;height:auto}
+#lab2 .l2-cta{display:flex;align-items:center;gap:14px;margin-top:11px;flex-wrap:wrap}
+#lab2 .l2-phlegend{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:12px}
+#lab2 .l2-phc{border:1px solid var(--line);border-radius:11px;padding:7px 9px;background:var(--w022,rgba(255,255,255,.03))}
+#lab2 .l2-phc b{display:block;font-size:11.5px;color:var(--teal);margin-bottom:2px}
+#lab2 .l2-phc span{font-size:10.5px;line-height:1.6;color:var(--dim,#93a5c0);display:block}
+#lab2 .l2-cta .l2-note{margin:0;flex:1;min-width:280px}
+#lab2 .l2-field{display:flex;flex-direction:column;gap:3px;font-size:11.5px;color:var(--dim,#93a5c0)}
+#lab2 .l2-field label{display:flex;justify-content:space-between;gap:6px;white-space:nowrap}
+#lab2 .l2-field b{color:var(--teal);font-weight:700;font-variant-numeric:tabular-nums}
+#lab2 .l2-go{justify-content:flex-end}
+#lab2 select,#lab2 input[type=range]{width:100%}
+#lab2 select{background:var(--w022,rgba(255,255,255,.04));color:inherit;border:1px solid var(--line);border-radius:9px;padding:5px 7px;font-size:11.5px}
+#lab2 input[type=range]{-webkit-appearance:none;appearance:none;height:16px;background:transparent}
+#lab2 input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:3px;background:var(--line)}
+#lab2 input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:13px;height:13px;margin-top:-4.5px;border-radius:50%;background:var(--teal);border:none;cursor:pointer}
+#lab2 input[type=range]::-moz-range-thumb{width:13px;height:13px;border:none;border-radius:50%;background:var(--teal);cursor:pointer}
+#lab2 .l2-note{margin:9px 0 0;font-size:11.5px;color:var(--dim,#93a5c0);line-height:1.7}
+#lab2 .l2-note b{color:var(--ink,inherit)}
+
+/* ---------- run view ---------- */
+#lab2 .l2-stats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;margin-bottom:7px}
+#lab2 .l2-stat{background:var(--w022,rgba(255,255,255,.04));border:1px solid var(--line);border-radius:10px;padding:4px 8px;display:flex;flex-direction:column;gap:1px}
+#lab2 .l2-stat span{font-size:10px;color:var(--dim,#93a5c0);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#lab2 .l2-stat b{font-size:13px;color:var(--ink,inherit);font-variant-numeric:tabular-nums}
+#lab2 .l2-grid{display:grid;grid-template-columns:392px minmax(0,1fr);gap:10px;align-items:stretch}
+#lab2 .l2-card{border:1px solid var(--line);border-radius:12px;background:var(--w022,rgba(255,255,255,.03));padding:7px 9px 8px;display:flex;flex-direction:column;min-width:0}
+#lab2 .l2-h{font-size:11px;color:var(--dim,#93a5c0);display:flex;justify-content:space-between;gap:8px;margin-bottom:5px}
+#lab2 .l2-hint{color:var(--teal);font-variant-numeric:tabular-nums}
+#lab2 .l2-right{display:flex;flex-direction:column;gap:8px;min-width:0}
+#lab2 .l2-right .l2-card{flex:1}
+#lab2 #l2conv,#lab2 #l2scatter{display:block;width:100%;height:auto}
+#lab2 .l2-mx{display:flex;flex-direction:column;gap:2px;flex:1;justify-content:space-around}
+#lab2 .l2-row{display:flex;align-items:center;gap:6px}
+#lab2 .l2-bits{display:flex;gap:2px}
+#lab2 .l2-bit{width:12px;height:14px;border-radius:3px;background:color-mix(in srgb,var(--ink,currentColor) 9%,transparent);border:1px solid transparent;font-size:9px;line-height:13px;text-align:center;color:var(--dim,#93a5c0)}
+#lab2 .l2-bit.one{background:color-mix(in srgb,var(--teal) 62%, transparent);border-color:transparent;color:#04211f}
+#lab2 .l2-bit.flip{background:color-mix(in srgb,var(--amber) 70%, transparent);border-color:transparent;color:#2a1700}
+#lab2 .l2-bit.levy{background:color-mix(in srgb,var(--violet) 75%, transparent);border-color:transparent;color:#fff}
+#lab2 .l2-bar{flex:1;height:7px;border-radius:4px;background:color-mix(in srgb,var(--ink,currentColor) 10%,transparent);overflow:hidden;min-width:26px}
+#lab2 .l2-bar i{display:block;height:100%;border-radius:4px;background:var(--teal)}
+#lab2 .l2-fv{width:31px;text-align:left;font-size:9.5px;color:var(--dim,#93a5c0);font-variant-numeric:tabular-nums;direction:ltr}
+#lab2 .l2-g{width:7px;height:7px;border-radius:50%;background:var(--ax,#6b7c94);flex:none}
+#lab2 .l2-row.win .l2-g{background:var(--green)}
+#lab2 .l2-row.best .l2-bar i{background:var(--amber)}
+#lab2 .l2-lg{display:flex;gap:10px;align-items:center;font-size:9.5px;color:var(--dim,#93a5c0);margin-top:6px;flex-wrap:wrap}
+#lab2 .l2-lg i{width:9px;height:9px;border-radius:2px;display:inline-block;margin-left:3px}
+#lab2 .l2-lg i.only{background:color-mix(in srgb,var(--teal) 62%, transparent)}
+#lab2 .l2-lg i.flip{background:color-mix(in srgb,var(--amber) 70%, transparent)}
+#lab2 .l2-lg i.levy{background:color-mix(in srgb,var(--violet) 75%, transparent)}
+
+#lab2 .l2-phases{display:flex;gap:6px;margin:8px 0 6px;flex-wrap:wrap}
+#lab2 .l2-ph{font-size:10.5px;padding:3px 9px;border-radius:999px;border:1px solid var(--line);color:var(--dim,#93a5c0)}
+#lab2 .l2-ph.done{color:var(--ink,inherit);border-color:color-mix(in srgb,var(--teal) 45%,transparent)}
+#lab2 .l2-ph.on{background:var(--teal);border-color:var(--teal);color:#03211f;font-weight:700}
+#lab2 .l2-say{margin:0 0 6px;font-size:11.5px;line-height:1.7;color:var(--ink,inherit);min-height:34px}
+#lab2 .l2-say b{color:var(--teal)}
+#lab2 .l2-say .am{color:var(--amber)}
+#lab2 .l2-say .vi{color:var(--violet)}
+#lab2 .l2-ctl{display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+#lab2 .l2-ctl .btn{padding:5px 12px;font-size:12px}
+#lab2 .l2-speed{font-size:10.5px;color:var(--dim,#93a5c0);display:flex;align-items:center;gap:6px}
+#lab2 .l2-speed input{width:78px}
+#lab2 .l2-pos{margin-right:auto;font-size:10.5px;color:var(--dim,#93a5c0);font-variant-numeric:tabular-nums}
+#lab2 .l2-result{margin-top:7px;border:1px solid color-mix(in srgb,var(--teal) 40%,transparent);border-radius:12px;padding:6px 11px 5px;background:color-mix(in srgb,var(--teal) 8%,transparent);font-size:11.5px;line-height:1.75}
+#lab2 .l2-result h4{margin:0 0 3px;font-size:12.5px;color:var(--teal)}
+#lab2 .l2-result .rgrid{display:grid;grid-template-columns:1fr 1fr;gap:1px 30px;margin:4px 0 2px;font-variant-numeric:tabular-nums}
+#lab2 .l2-result .rc{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:1.5px 0;border-bottom:1px dashed color-mix(in srgb,var(--line) 65%,transparent);min-width:0}
+#lab2 .l2-result .rc span{font-size:10.5px;color:var(--dim,#93a5c0);white-space:nowrap}
+#lab2 .l2-result .rc b{font-size:11.5px;color:var(--ink,inherit);white-space:nowrap}
+#lab2 .l2-result .rc.wide{grid-column:span 2;border-bottom:none;padding-top:0}
+#lab2 .l2-result .rc.wide b{font-size:12.5px}
+#lab2 .l2-result code{direction:ltr;display:inline-block;font-size:11px;letter-spacing:1px;background:var(--w022,rgba(255,255,255,.06));padding:1px 6px;border-radius:6px}
+#lab2 .l2-dim{color:var(--dim,#93a5c0)}
+@media (max-width:820px){
+  #lab2 .l2-sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #lab2 .l2-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+  #lab2 .l2-grid{grid-template-columns:minmax(0,1fr)}
+}
+
+/* ==/LAB2:CSS== */
+
 /* ============================================================
    AUTO-PRESENTATION LAYER  (cursor · captions · controls)
    ============================================================ */
@@ -724,6 +839,19 @@ body.touring .welcome{display:none}
 
 /* a little more separation for the light theme card */
 html[data-theme="light"] .welcome .wcard{box-shadow:0 32px 74px -34px rgba(28,48,84,.3),0 0 0 1px rgba(61,218,208,.10) inset}
+
+/* "you cannot turn pages while the voice is running" hint */
+#tnav{
+  position:fixed;left:50%;bottom:120px;transform:translateX(-50%) translateY(10px);
+  z-index:960;max-width:min(620px,90vw);text-align:center;
+  padding:8px 16px;border-radius:999px;font-size:12.5px;font-weight:700;
+  background:rgba(255,184,92,.16);border:1px solid rgba(255,184,92,.55);color:var(--pause-txt);
+  backdrop-filter:blur(8px);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease
+}
+#tnav.on{opacity:1;transform:translateX(-50%) translateY(0)}
+html[data-theme="light"] #tnav{background:rgba(255,184,92,.22);color:#7a4b00;border-color:rgba(196,122,8,.5)}
+@media (max-width:760px){ #tnav{bottom:112px;font-size:11.5px;padding:7px 12px} }
 
 </style>
 <script>/* restore the saved theme before the first paint */
@@ -1388,13 +1516,136 @@ try{var __t=localStorage.getItem('bhms-theme');if(__t==='dark'||__t==='light')do
       همه اعداد از جدول‌های خود مقاله گرفته شده‌اند (میانگین رتبه فریدمن، میانگین اندازه زیرمجموعه، میانگین دقت،
       مقادیر p ویلکاکسون). دو لغزنده بخش ۴ و نمایش پرواز لوی در بخش ۶ صریحاً «نمایشی» برچسب خورده‌اند و داده اندازه‌گیری‌شده نیستند؛
       آزمایشگاه بخش ۹ هم روی یک مثال کوچکِ ساختگی اجرا می‌شود و عددهایش داده مقاله نیست.
+      آزمایشگاه پایانی (بخش ۱۷) از این هم فراتر می‌رود: آن‌جا داده در همان لحظه ساخته می‌شود و همهٔ عددها
+      از اجرای واقعی KNN و BHMS روی همان داده می‌آید — باز هم داده ساختگی است، نه داده مقاله.
     </p>
     <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px">
       <button class="btn primary" id="homeBtn">بازگشت به آغاز ↑</button>
-      <button class="btn" id="retakeBtn">آزمایشگاه: اجرای گام‌به‌گام</button>
+      <button class="btn" id="retakeBtn">آزمایشگاه توضیحی (بخش ۹)</button>
+      <button class="btn" id="realLabBtn">آزمایشگاه واقعی: اجرای کامل ←</button>
     </div>
   </div>
 </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ==LAB2:SECTION== -->
+<!-- ===================== 18 · REAL LAB ===================== -->
+<section class="slide" data-ch="آزمایشگاه واقعی">
+  <div class="slide-inner st">
+    <p class="kicker"><span class="num">۱۷</span> آزمایشگاه واقعی · اجرای کامل</p>
+    <h2 style="margin-bottom:2px">BHMS روی دادهٔ خودتان — یک اجرا، بیت‌به‌بیت</h2>
+    <p class="tiny" style="margin:0 0 8px">
+      این‌جا هیچ عددی از پیش نوشته نشده: داده ساخته می‌شود، هر پیشنهاد با KNN واقعی ارزیابی می‌شود و هر گام
+      الگوریتم با جست‌وجوی همین صفحه اجرا می‌شود. هیچ گامی خودکار رد نمی‌شود؛ اگر بخواهید، خودتان «تا پایان» را بزنید.
+    </p>
+
+    <div class="l2" id="lab2">
+      <!-- ---------- setup ---------- -->
+      <div class="l2-setup" id="l2setup">
+        <div class="l2-two">
+          <div class="l2-controls">
+            <div class="l2-field">
+              <label>نوع داده</label>
+              <select id="l2preset">
+                <option value="linear">خطی · جداشدنی</option>
+                <option value="xor">غیرخطی · XOR</option>
+                <option value="noisy">پرنوفه · برچسب آشفته</option>
+                <option value="sparse">تُنُک · ۲ ستون آگاهانه</option>
+              </select>
+            </div>
+            <div class="l2-field">
+              <label>تابع انتقال</label>
+              <select id="l2tf">
+                <option value="s1">S1 · سیگموید</option>
+                <option value="s2">S2 · سیگموید ملایم</option>
+                <option value="v1">V1 · V شکل</option>
+                <option value="v2">V2 · tanh</option>
+              </select>
+            </div>
+            <div class="l2-field"><label>نمونه‌ها (n) <b id="l2nV">۱۲۰</b></label><input type="range" id="l2n" min="60" max="180" step="20" value="120"></div>
+            <div class="l2-field"><label>ویژگی‌ها (d) <b id="l2dV">۱۲</b></label><input type="range" id="l2d" min="8" max="20" step="2" value="12"></div>
+            <div class="l2-field"><label>جمعیت (P) <b id="l2PV">۱۲</b></label><input type="range" id="l2P" min="6" max="16" step="2" value="12"></div>
+            <div class="l2-field"><label>تکرارها (T) <b id="l2TV">۲۰</b></label><input type="range" id="l2T" min="5" max="30" step="5" value="20"></div>
+            <div class="l2-field"><label>ضریب حرکت C <b id="l2CV">۲٫۰</b></label><input type="range" id="l2C" min="1" max="30" step="1" value="20"></div>
+            <div class="l2-field"><label>احتمال جهش لوی <b id="l2lV">۰٫۲۵</b></label><input type="range" id="l2l" min="0" max="50" step="5" value="25"></div>
+            <div class="l2-field"><label>وزن خطا (α) <b id="l2aV">۰٫۷۰</b></label><input type="range" id="l2a" min="50" max="95" step="5" value="70"></div>
+            <div class="l2-field"><label>همسایهٔ KNN (k) <b id="l2kV">۵</b></label><input type="range" id="l2k" min="1" max="9" step="2" value="5"></div>
+            <div class="l2-field"><label>دانهٔ تصادفی <b id="l2sV">۷</b></label><input type="range" id="l2s" min="1" max="30" step="1" value="7"></div>
+          </div>
+          <div class="l2-prev">
+            <div class="l2-h">پیش‌نمایش دادهٔ ساخته‌شده <span class="l2-hint" id="l2pvh"></span></div>
+            <svg id="l2pv" viewBox="0 0 300 196"></svg>
+            <p class="l2-note" id="l2pvt"></p>
+          </div>
+        </div>
+        <div class="l2-phlegend" id="l2phlegend"></div>
+        <div class="l2-cta">
+          <button class="btn primary" id="l2runBtn" type="button">ساخت داده و اجرای گام‌به‌گام</button>
+          <p class="l2-note" id="l2preview"></p>
+        </div>
+      </div>
+
+      <!-- ---------- run ---------- -->
+      <div class="l2-run" id="l2run" hidden>
+        <div class="l2-stats">
+          <div class="l2-stat"><span>تکرار</span><b id="l2sit">۰/۰</b></div>
+          <div class="l2-stat"><span>بهترین برازش</span><b id="l2sbf">—</b></div>
+          <div class="l2-stat"><span>دقت بهترین</span><b id="l2sac">—</b></div>
+          <div class="l2-stat"><span>اندازهٔ زیرمجموعه</span><b id="l2ssz">—</b></div>
+          <div class="l2-stat"><span>تنوع (همینگ)</span><b id="l2sdiv">—</b></div>
+          <div class="l2-stat"><span>ارزیابی‌های KNN</span><b id="l2sev">۰</b></div>
+        </div>
+        <div class="l2-grid">
+          <div class="l2-card l2-mx-card">
+            <div class="l2-h">جمعیت · رشته‌های بیتی <span class="l2-hint" id="l2mxh"></span></div>
+            <div class="l2-mx" id="l2mx"></div>
+            <div class="l2-lg"><i class="only"></i>انتخاب‌شده <i class="flip"></i>تغییر در حرکت <i class="levy"></i>جهش لوی</div>
+          </div>
+          <div class="l2-right">
+            <div class="l2-card"><div class="l2-h">همگرایی · بهترین و میانگین برازش</div><svg id="l2conv" viewBox="0 0 520 116"></svg></div>
+            <div class="l2-card"><div class="l2-h">فضای جست‌وجو · اندازه در برابر خطا</div><svg id="l2scatter" viewBox="0 0 520 132"></svg></div>
+          </div>
+        </div>
+        <div class="l2-phases" id="l2phases"></div>
+        <p class="l2-say" id="l2say"></p>
+        <div class="l2-ctl">
+          <button class="btn primary" id="l2stepBtn" type="button">گام بعد ←</button>
+          <button class="btn" id="l2autoBtn" type="button">اجرای خودکار</button>
+          <label class="l2-speed">سرعت <input type="range" id="l2speed" min="1" max="10" step="1" value="6"></label>
+          <button class="btn" id="l2endBtn" type="button">تا پایان ⏭</button>
+          <button class="btn" id="l2resetBtn" type="button">تغییر پارامترها</button>
+          <span class="l2-pos" id="l2pos"></span>
+        </div>
+        <div class="l2-result" id="l2result" hidden></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==/LAB2:SECTION== -->
 
 </div>
 
@@ -1433,7 +1684,7 @@ slides.forEach(function(s,i){
   var b = el('button');
   b.type = 'button';
   b.title = (i+1)+'. '+(s.getAttribute('data-ch')||'');
-  b.addEventListener('click', function(){ show(i); });
+  b.addEventListener('click', function(){ if(navLocked()){ navBlocked(); return; } show(i); });
   dotsEl.appendChild(b);
 });
 var dotBtns = $$('#dots button');
@@ -1470,17 +1721,27 @@ function show(i){
   setTimeout(function(){ fitSlide(s); }, 60);
   setTimeout(function(){ fitSlide(s); }, 320);
 }
+/* while the voice-over is running the narration owns the deck: the reader's own
+   page turns are refused (and explained) instead of fighting the timeline */
+function navLocked(){ return !!(window.__tourNavLocked && window.__tourNavLocked()); }
+function navBlocked(){ if(window.__tourBlocked) window.__tourBlocked(); }
+/* tell the narration that this move was the reader's, so it can follow the page */
+function navMark(){ if(window.__tourUserNav) window.__tourUserNav(); }
+
 window.goTo = show;
 function next(){ show(cur+1); }
 function prev(){ show(cur-1); }
-$('#nextBtn').addEventListener('click', next);
-$('#prevBtn').addEventListener('click', prev);
+$('#nextBtn').addEventListener('click', function(){ if(navLocked()){ navBlocked(); return; } navMark(); next(); });
+$('#prevBtn').addEventListener('click', function(){ if(navLocked()){ navBlocked(); return; } navMark(); prev(); });
 
 document.addEventListener('keydown', function(e){
   var t = e.target, tag = t && t.tagName ? t.tagName : '';
   if(tag==='INPUT' || tag==='TEXTAREA' || tag==='SELECT') return;
   if(tag==='BUTTON' && (e.key===' '||e.key==='Enter')) return;
   var k = e.key;
+  if(navLocked() && (k==='ArrowLeft'||k==='ArrowRight'||k==='ArrowUp'||k==='ArrowDown'||k==='PageUp'||k==='PageDown'||k===' '||k==='Enter'||k==='Home'||k==='End')){
+    e.preventDefault(); navBlocked(); return;
+  }
   if(k==='ArrowLeft'||k==='ArrowDown'||k==='PageDown'||k===' '||k==='Enter'){ e.preventDefault(); next(); }
   else if(k==='ArrowRight'||k==='ArrowUp'||k==='PageUp'){ e.preventDefault(); prev(); }
   else if(k==='Home'){ e.preventDefault(); show(0); }
@@ -1493,18 +1754,21 @@ function isFormTarget(t){ return !!(t && t.closest && t.closest('input,textarea,
 var wheelLock = 0;
 window.addEventListener('wheel', function(e){
   if(isFormTarget(e.target)) return;
+  if(navLocked()){ e.preventDefault(); navBlocked(); return; }
   var now = Date.now();
   if(now - wheelLock < 850){ e.preventDefault(); return; }
   if(Math.abs(e.deltaY) < 14) return;
   e.preventDefault();
   wheelLock = now;
+  navMark();
   if(e.deltaY > 0) next(); else prev();
 }, {passive:false});
 
 /* touch */
-var tsX=0, tsY=0, tsT=0;
+var tsX=0, tsY=0, tsT=0, tsForm=false;
 window.addEventListener('touchstart', function(e){
-  if(isFormTarget(e.target)) return;
+  tsForm = isFormTarget(e.target);
+  if(tsForm) return;
   tsX = e.touches[0].clientX; tsY = e.touches[0].clientY; tsT = Date.now();
 }, {passive:true});
 window.addEventListener('touchend', function(e){
@@ -1512,10 +1776,13 @@ window.addEventListener('touchend', function(e){
   var dx = e.changedTouches[0].clientX - tsX;
   var dy = e.changedTouches[0].clientY - tsY;
   var dt = Date.now() - tsT;
-  if(dt < 800 && Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy)){
-    if(dx < 0) next(); else prev();   /* swipe left = forward in RTL */
-  } else if(dt < 800 && Math.abs(dy) > 70 && Math.abs(dy) > Math.abs(dx)*1.6){
-    if(dy < 0) next(); else prev();
+  var swipe = (dt < 800 && Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy)) ||
+              (dt < 800 && Math.abs(dy) > 70 && Math.abs(dy) > Math.abs(dx)*1.6);
+  if(swipe && !tsForm){
+    if(navLocked()){ navBlocked(); tsT = 0; return; }
+    navMark();
+    if(Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy)){ if(dx < 0) next(); else prev(); }
+    else { if(dy < 0) next(); else prev(); }
   }
   tsT = 0;
 }, {passive:true});
@@ -2304,6 +2571,7 @@ $('#homeBtn').addEventListener('click', function(){ show(0); });
 })();
 
 $('#retakeBtn').addEventListener('click', function(){ show(9); });
+$('#realLabBtn').addEventListener('click', function(){ show(17); });
 
 /* ============================================================
    15. boot
@@ -2314,6 +2582,686 @@ setTimeout(fitAll, 120);
 setTimeout(fitAll, 400);
 window.addEventListener('load', function(){ fitAll(); setTimeout(fitAll, 150); });
 })();
+</script>
+<script>
+
+</script>
+<script>
+
+</script>
+<script>
+
+</script>
+<script>
+
+</script>
+<script>
+
+</script>
+<script>
+
+</script>
+<script>
+
+</script>
+<script>
+
+</script>
+<script>
+
+</script>
+<script>
+
+</script>
+<script>
+
+</script>
+<script>
+
+</script>
+<script>
+// ==LAB2:JS==
+/* =========================================================================
+   واقعی‌ترین آزمایشگاه: یک اجرای کامل BHMS روی داده‌ای که همین حالا ساخته می‌شود.
+   هیچ عدد آماده‌ای در این فایل نیست: هر برازش با KNN واقعی (یکی را بیرون بگذار)
+   روی همین نمونه‌ها حساب می‌شود و هر گام الگوریتم جداگانه و با دستور کاربر اجرا می‌شود.
+   ========================================================================= */
+(function(){
+"use strict";
+var root = document.getElementById('lab2');
+if(!root) return;
+
+/* ---------- small helpers ---------- */
+var FA = '۰۱۲۳۴۵۶۷۸۹';
+function fa(v){ return String(v).replace(/[0-9]/g, function(d){ return FA[+d]; }); }
+function fx(n,d){ var s = Number(n).toFixed(d===undefined?2:d); return fa(s).replace('.', '٫'); }
+function $(s){ return root.querySelector(s); }
+function el(t,c,h){ var e=document.createElement(t); if(c) e.className=c; if(h!==undefined) e.innerHTML=h; return e; }
+function argmin(a){ var b=0; for(var i=1;i<a.length;i++) if(a[i]<a[b]) b=i; return b; }
+function mean(a){ var s=0; for(var i=0;i<a.length;i++) s+=a[i]; return a.length ? s/a.length : 0; }
+function fitActive(){ if(window.fitActive) window.fitActive(); }
+
+/* deterministic PRNG (mulberry32) + gaussian */
+function rng(seed){ var a = (seed>>>0) || 1; return function(){ a=(a+0x6D2B79F5)|0; var t=Math.imul(a^(a>>>15),1|a); t=(t+Math.imul(t^(t>>>7),61|t))^t; return ((t^(t>>>14))>>>0)/4294967296; }; }
+function gauss(R){ var u=0,v=0; while(!u) u=R(); while(!v) v=R(); return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v); }
+/* Abramowitz–Stegun erf */
+function erf(x){ var s=x<0?-1:1; x=Math.abs(x); var t=1/(1+0.3275911*x);
+  var y=1-((((1.061405429*t-1.453152027)*t+1.421413741)*t-0.284496736)*t+0.254829592)*t*Math.exp(-x*x);
+  return s*y; }
+
+/* ---------- controls ---------- */
+var Pvs = { preset:$('#l2preset'), tf:$('#l2tf'), n:$('#l2n'), d:$('#l2d'), P:$('#l2P'), T:$('#l2T'),
+            C:$('#l2C'), l:$('#l2l'), a:$('#l2a'), k:$('#l2k'), s:$('#l2s') };
+var PRE = $('#l2preview'), SETUP = $('#l2setup'), RUN = $('#l2run');
+
+var PRESETS = {
+  linear:{ name:'خطی و جداشدنی', mOf:function(d){ return Math.max(2, Math.round(d*0.25)); }, noise:0,   labelNoise:0.02, note:'کلاس با یک مرز خطی روی چند ستون ساخته می‌شود؛ بقیه ستون‌ها نوفهٔ محض‌اند.' },
+  xor:   { name:'غیرخطی (XOR)',   mOf:function(){ return 2; },                          noise:0,   labelNoise:0.02, note:'کلاس از XOR دو ستون می‌آید؛ kNN با یک ستون تنها نمی‌تواند جدا کند، پس زیرمجموعهٔ درست نیاز به هر دو دارد.' },
+  noisy: { name:'پرنوفه',         mOf:function(d){ return Math.max(2, Math.round(d*0.3)); }, noise:2.6, labelNoise:0.14, note:'سیگنال ضعیف و ۱۴٪ برچسب آشفته: الگوریتم باید ستون‌های کم‌فایده را کنار بگذارد بدون اینکه دقت فرو بریزد.' },
+  sparse:{ name:'تُنُک',           mOf:function(){ return 2; },                          noise:1.1, labelNoise:0.04, note:'فقط ۲ ستون از d ستون آگاهانه است؛ آزمون سختی برای تُنُک‌سازی.' }
+};
+
+function cfgFromUI(){
+  var pr = Pvs.preset.value, d = +Pvs.d.value, P = PRESETS[pr];
+  return { preset:pr, n:+Pvs.n.value, d:d, m:Math.min(d, P.mOf(d)), noise:P.noise, labelNoise:P.labelNoise,
+           P:+Pvs.P.value, T:+Pvs.T.value, C:(+Pvs.C.value)/10, pLevy:(+Pvs.l.value)/100,
+           alpha:(+Pvs.a.value)/100, k:+Pvs.k.value, tf:Pvs.tf.value, seed:+Pvs.s.value };
+}
+function syncLabels(){
+  var c = cfgFromUI();
+  $('#l2nV').textContent = fa(c.n); $('#l2dV').textContent = fa(c.d);
+  $('#l2PV').textContent = fa(c.P); $('#l2TV').textContent = fa(c.T);
+  $('#l2CV').textContent = fx(c.C,1); $('#l2lV').textContent = fx(c.pLevy,2);
+  $('#l2aV').textContent = fx(c.alpha,2); $('#l2kV').textContent = fa(c.k); $('#l2sV').textContent = fa(c.seed);
+  /* T و P نباید بیشتر از توان محاسباتی این اسلاید شوند */
+  $('#l2preview').innerHTML = 'دادهٔ ساخته‌شده: <b>'+fa(c.n)+' نمونه</b>، <b>'+fa(c.d)+' ستون</b> که فقط <b>'+fa(c.m)+
+    '</b> ستونش آگاهانه است · جمعیت <b>'+fa(c.P)+'</b> · <b>'+fa(c.T)+'</b> تکرار · '
+    + 'کل ارزیابی‌های KNN حدود <b>'+fa(c.P*(c.T+1))+'</b> · '+PRESETS[c.preset].note;
+  if(!started) renderPreview();
+}
+/* ---------- پیش‌نمایش داده: نقشهٔ حرارتی نمونه‌ها × ستون‌ها ---------- */
+function renderPreview(){
+  var c = cfgFromUI(), D0 = makeData(c), svg = $('#l2pv');
+  var W=300, H=196, lab=0, top=14, bot=12, d=D0.d, n=D0.n;
+  var rows = Math.min(n, 56);
+  var cw = (W - 12) / d, ch = (H - top - bot) / rows;
+  var out = '';
+  for(var r=0;r<rows;r++){
+    var i = Math.round(r*(n-1)/(rows-1));
+    var cls = D0.y[i] ? 'var(--teal)' : 'var(--amber)';
+    out += '<rect x="2" y="'+(top + r*ch).toFixed(2)+'" width="3.5" height="'+(ch*0.9).toFixed(2)+'" fill="'+cls+'" fill-opacity=".9"/>';
+    for(var j=0;j<d;j++){
+      var v = Math.max(-2.2, Math.min(2.2, D0.X[i][j])) / 2.2;
+      var col = v >= 0 ? 'rgba(15,176,164,'+(0.10 + 0.75*Math.abs(v)).toFixed(2)+')'
+                       : 'rgba(217,47,86,'+(0.10 + 0.75*Math.abs(v)).toFixed(2)+')';
+      out += '<rect x="'+(8 + j*cw).toFixed(2)+'" y="'+(top + r*ch).toFixed(2)+'" width="'+(cw*0.86).toFixed(2)
+           + '" height="'+(ch*0.86).toFixed(2)+'" fill="'+col+'"/>';
+    }
+  }
+  out += '<text x="'+(W-6)+'" y="'+(H-3)+'" font-size="7.5" fill="currentColor" fill-opacity=".45" text-anchor="end">ستون‌ها →</text>';
+  out += '<text x="2" y="9" font-size="7.5" fill="currentColor" fill-opacity=".45">نمونه‌ها · نوار کنار: کلاس</text>';
+  svg.innerHTML = out;
+  $('#l2pvh').textContent = fa(D0.n)+' نمونه · کلاس‌ها '+fa(D0.ones)+'/'+fa(D0.n-D0.ones);
+  $('#l2pvt').innerHTML = 'هر ردیف یک نمونه، هر ستون یک ویژگی؛ سبز و سرخ یعنی مقدار بالا و پایین. '
+    + 'ستونی که رنگ‌هایش با نوار کلاس کنار صفحه هم‌آهنگ است، سیگنال دارد؛ ستون بی‌الگو نوفه است.';
+}
+
+function renderLegend(){
+  var box = $('#l2phlegend');
+  if(!box) return;
+  var h = '';
+  for(var i=0;i<PHASES.length;i++){
+    h += '<div class="l2-phc"><b>گام '+fa(i+1)+' · '+PHASES[i].k+'</b><span>'+PHASES[i].d+'</span></div>';
+  }
+  box.innerHTML = h;
+}
+
+Object.keys(Pvs).forEach(function(k){
+  var e = Pvs[k];
+  e.addEventListener('input', syncLabels);
+  e.addEventListener('change', function(){ syncLabels(); if(started) reset(true); });
+});
+
+/* =========================================================================
+   1. داده
+   ========================================================================= */
+function makeData(c){
+  var R = rng(c.seed*2654435761 + 12345);
+  var n=c.n, d=c.d, m=c.m, i, j, X=[], y=[], W=[], s=[];
+  for(j=0;j<d;j++) W.push(0);
+  for(j=0;j<m;j++) W[j] = (R()<0.5 ? -1 : 1) * (0.9 + 0.8*R());
+  for(i=0;i<n;i++){
+    var row=[];
+    for(j=0;j<d;j++) row.push(gauss(R));
+    var sc;
+    if(c.preset === 'xor'){ sc = ((row[0] > 0) !== (row[1] > 0)) ? 1 : -1; }
+    else { sc = 0; for(j=0;j<m;j++) sc += W[j]*row[j]; sc += gauss(R)*c.noise; }
+    X.push(row); s.push(sc);
+  }
+  /* برچسب با شکستن روی میانه: کلاس‌ها متعادل می‌مانند */
+  var sorted = s.slice().sort(function(a,b){ return a-b; });
+  var thr = (sorted[Math.floor(n/2)-1] + sorted[Math.floor(n/2)]) / 2;
+  for(i=0;i<n;i++){
+    var lab = s[i] > thr ? 1 : 0;
+    if(R() < c.labelNoise) lab = 1-lab;
+    y.push(lab);
+  }
+  /* استانداردسازی ستون‌ها */
+  var Xs=[], mu=[], sd=[];
+  for(j=0;j<d;j++){
+    var sum=0; for(i=0;i<n;i++) sum += X[i][j];
+    var m0=sum/n, v=0; for(i=0;i<n;i++){ var dd=X[i][j]-m0; v+=dd*dd; }
+    mu.push(m0); sd.push(Math.sqrt(v/n) || 1);
+  }
+  for(i=0;i<n;i++){ var r2=[]; for(j=0;j<d;j++) r2.push((X[i][j]-mu[j])/sd[j]); Xs.push(r2); }
+  var ones=0; for(i=0;i<n;i++) if(y[i]) ones++;
+  return { X:Xs, y:y, n:n, d:d, m:m, preset:c.preset, ones:ones, thr:thr };
+}
+
+/* ---------- ارزیابی واقعی: kNN با «یکی را بیرون بگذار» ---------- */
+function makeEvaluator(D, k){
+  var n=D.n, d=D.d, X=D.X, y=D.y, cache = {};
+  return function evalMask(bits){
+    var key = bits.join(''), hit = cache[key];
+    if(hit) return hit;
+    var idx=[], j, t, i;
+    for(j=0;j<d;j++) if(bits[j]) idx.push(j);
+    var c = idx.length;
+    if(!c){ var e0 = {acc:0, cnt:0, ok:false}; cache[key]=e0; return e0; }
+    var kk = Math.min(k, n-1), correct = 0;
+    for(i=0;i<n;i++){
+      var xi = X[i], bd = [], bn = [];
+      for(var q=0;q<n;q++){
+        if(q===i) continue;
+        var xq = X[q], s2 = 0;
+        for(t=0;t<c;t++){ var dv = xi[idx[t]] - xq[idx[t]]; s2 += dv*dv; }
+        if(bd.length < kk){ bd.push(s2); bn.push(y[q]); }
+        else {
+          var worst=0; for(var z=1;z<bd.length;z++) if(bd[z]>bd[worst]) worst=z;
+          if(s2 < bd[worst]){ bd[worst]=s2; bn[worst]=y[q]; }
+        }
+      }
+      var v=0; for(t=0;t<bn.length;t++) v += bn[t];
+      var pred = (v*2 > bn.length) ? 1 : 0;
+      if(pred === y[i]) correct++;
+    }
+    var out = { acc:correct/n, cnt:c, ok:true };
+    cache[key] = out;
+    return out;
+  };
+}
+
+/* =========================================================================
+   2. موتور: وضعیت و گام‌ها
+   ========================================================================= */
+var CFG=null, D=null, EV=null, S=null, started=false, timer=null, auto=false;
+
+var PHASES = [
+  { k:'گروه‌بندی همینگ',  d:'پیشنهادها با شمارش بیت‌های متفاوت به دو گروه تقسیم می‌شوند؛ گروهی که میانگین برازش کمتری دارد گروهِ موفق است.' },
+  { k:'حرکت',             d:'هر عضو با ضریب C به‌سوی بهترین عضو گروهِ موفق می‌رود و کمی هم تصادفی می‌گردد؛ بعد با تابع انتقال به بیت برمی‌گردد.' },
+  { k:'ارزیابی',          d:'زیرمجموعهٔ هر نامزد با kNN و «یکی را بیرون بگذار» سنجیده می‌شود؛ برازش = α·خطا + β·(اندازه ÷ d).' },
+  { k:'جهش لوی',          d:'با احتمالی کوچک یکی از پیشنهادها جهش لوی می‌خورد: چند بیت یک‌جا می‌پرد تا از دام محلی بیرون بزند.' },
+  { k:'انتخاب',           d:'هر نامزد فقط اگر برازشش بهتر شده باشد جایگزین می‌شود؛ نخبهٔ جهانی هم در جمعیت نگه داشته می‌شود.' }
+];
+
+function tfP(x, mode){
+  switch(mode){
+    case 's1': return 1/(1+Math.exp(-x));
+    case 's2': return 1/(1+Math.exp(-x/2));
+    case 'v1': return Math.abs(erf(Math.sqrt(Math.PI)/2*x));
+    case 'v2': return Math.abs(Math.tanh(x));
+  }
+  return 1/(1+Math.exp(-x));
+}
+function binarize(pos, mode, R){
+  var b=[]; for(var j=0;j<pos.length;j++) b.push(R() < tfP(pos[j], mode) ? 1 : 0);
+  return b;
+}
+function hd(a,b){ var s=0; for(var j=0;j<a.length;j++) if(a[j]!==b[j]) s++; return s; }
+function gaussMask(){
+  for(var t=0;t<40;t++){
+    var m=[]; for(var j=0;j<CFG.d;j++) m.push(Math.random()<0.5?1:0);
+    var c=0; for(var j2=0;j2<m.length;j2++) c+=m[j2];
+    if(c>0) return m;
+  }
+  var m2=[]; for(var j3=0;j3<CFG.d;j3++) m2.push(1); return m2;
+}
+
+function fitness(ev){
+  var beta = 1 - CFG.alpha;
+  return CFG.alpha*(1-ev.acc) + beta*(ev.cnt/CFG.d);
+}
+
+function newRun(){
+  CFG = cfgFromUI();
+  D = makeData(CFG);
+  EV = makeEvaluator(D, CFG.k);
+  S = { it:0, phase:-1, evals:0, done:false, startedAt:Date.now(),
+        pos:[], bits:[], fit:[], err:[], cnt:[], cand:null, levy:null, move:null,
+        groups:new Array(CFG.P).fill(0), gm:[0,0], win:0, gBest:0,
+        hist:[], best:null, say:'', refuse:0, accept:0, changed:0 };
+  var R = rng(CFG.seed*7919 + 17);
+  S.rnd = R;
+  for(var i=0;i<CFG.P;i++){
+    var p=[]; for(var j=0;j<CFG.d;j++) p.push(gauss(R));
+    S.pos.push(p);
+    S.bits.push(binarize(p, CFG.tf, R));
+  }
+  for(var i2=0;i2<CFG.P;i2++){
+    var ev = EV(S.bits[i2]);
+    S.evals++;
+    S.err.push(1-ev.acc); S.cnt.push(ev.cnt); S.fit.push(fitness(ev));
+  }
+  var b = argmin(S.fit);
+  S.best = { mask:S.bits[b].slice(), fit:S.fit[b], err:S.err[b], cnt:S.cnt[b], it:0 };
+  S.hist.push({ it:0, best:S.best.fit, mean:mean(S.fit), div:divergence() });
+  S.base = EV(new Array(CFG.d).fill(1));   /* همهٔ ستون‌ها، برای مقایسه */
+  S.S = null;
+  computeGroups();
+  S.say = 'داده ساخته شد و '+fa(CFG.P)+' پیشنهاد تصادفی ارزیابی شدند. بهترین پیشنهاد اولیه: '
+        + '<b>'+fa(S.best.cnt)+'</b> ستون با دقت <b>'+fx(1-S.best.err,3)+'</b> (برازش '+fx(S.best.fit,3)+').';
+  S.phase = 0;
+  started = true;
+  SETUP.hidden = true; RUN.hidden = false;
+  render(); fitActive();
+}
+
+function divergence(){
+  var P=CFG.P, bits=S.bits, tot=0, c=0;
+  for(var a=0;a<P;a++) for(var b=a+1;b<P;b++){ tot += hd(bits[a], bits[b]); c++; }
+  return c ? tot/c : 0;
+}
+
+/* --- گام ۰: گروه‌بندی با همینگ (k-medoids سبک) --- */
+function computeGroups(){
+  var P=CFG.P, bits=S.bits, g=new Array(P).fill(0), i, r, j;
+  var b = argmin(S.fit), far = b, bd = -1;
+  for(i=0;i<P;i++){ var h = hd(bits[i], bits[b]); if(h > bd){ bd = h; far = i; } }
+  var c = [bits[b].slice(), bits[far].slice()];
+  for(r=0;r<4;r++){
+    for(i=0;i<P;i++) g[i] = (hd(bits[i], c[0]) <= hd(bits[i], c[1])) ? 0 : 1;
+    for(var k2=0;k2<2;k2++){
+      var bi=-1, bf=Infinity;
+      for(i=0;i<P;i++) if(g[i]===k2 && S.fit[i] < bf){ bf = S.fit[i]; bi = i; }
+      if(bi >= 0) c[k2] = bits[bi].slice();
+    }
+  }
+  var sums=[0,0], ns=[0,0];
+  for(i=0;i<P;i++){ sums[g[i]] += S.fit[i]; ns[g[i]]++; }
+  if(!ns[0] || !ns[1]){ /* اگر گروهی خالی شد همه در یک گروه‌اند */ }
+  S.groups = g;
+  S.gm = [ ns[0] ? sums[0]/ns[0] : Infinity, ns[1] ? sums[1]/ns[1] : Infinity ];
+  S.win = (S.gm[0] <= S.gm[1]) ? 0 : 1;
+  var bi2=-1, bf2=Infinity;
+  for(i=0;i<P;i++) if(g[i]===S.win && S.fit[i] < bf2){ bf2 = S.fit[i]; bi2 = i; }
+  S.gBest = bi2;
+  S.gCount = [ns[0], ns[1]];
+}
+
+/* --- گام ۱: حرکت به‌سوی گروه موفق + تابع انتقال --- */
+function doMove(){
+  var P=CFG.P, d=CFG.d, R=S.rnd, C=CFG.C, tgt=S.gBest;
+  var cb=[], cp=[], fl=[];
+  for(var i=0;i<P;i++){
+    if(i===tgt){ cb.push(S.bits[i].slice()); cp.push(S.pos[i].slice()); fl.push([]); continue; }
+    var jr = Math.floor(R()*P), np=[], f=[];
+    /* کاوش در آغاز زیاد و در ادامه کم می‌شود تا جست‌وجو در پایان دقیق‌تر باشد */
+    var ex = 0.6 * Math.max(0, 1 - S.it / Math.max(1, CFG.T));
+    for(var j=0;j<d;j++){
+      var r1 = R(), r2 = R();
+      var xb = S.pos[tgt][j], xr = S.pos[jr][j];
+      var v = S.pos[i][j] + C*r1*(xb - S.pos[i][j]) + ex*r2*(xr - S.pos[i][j]);
+      np.push(Math.max(-6, Math.min(6, v)));
+    }
+    var nb = binarize(np, CFG.tf, R);
+    for(var j2=0;j2<d;j2++) if(nb[j2] !== S.bits[i][j2]) f.push(j2);
+    cb.push(nb); cp.push(np); fl.push(f);
+  }
+  /* نامزد بی‌بیت جایز نیست */
+  for(i=0;i<P;i++){ var c=0; for(var j3=0;j3<d;j3++) c += cb[i][j3]; if(!c) cb[i][Math.floor(R()*d)] = 1; }
+  S.cand = { bits:cb, pos:cp, flips:fl, fit:null, err:null, cnt:null };
+  var tot=0; for(i=0;i<P;i++) tot += fl[i].length;
+  S.changed = tot;
+  S.move = { changed:tot, agents:fl.filter(function(a){ return a.length; }).length, tgt:tgt };
+}
+
+/* --- گام ۲: ارزیابی نامزدها --- */
+function doEval(){
+  var P=CFG.P, fit=[], err=[], cnt=[];
+  for(var i=0;i<P;i++){
+    var ev = EV(S.cand.bits[i]); S.evals++;
+    err.push(1-ev.acc); cnt.push(ev.cnt); fit.push(fitness(ev));
+  }
+  S.cand.fit = fit; S.cand.err = err; S.cand.cnt = cnt;
+}
+
+/* --- گام ۳: جهش لوی --- */
+function levyVec(R){
+  var beta = 1.5;
+  var u = gauss(R), v = gauss(R);
+  var sg = u/Math.pow(Math.abs(v), 1/beta);
+  return 0.35 * sg;
+}
+function doLevy(){
+  var R=S.rnd, d=CFG.d;
+  if(R() >= CFG.pLevy){ S.levy = { none:true }; return; }
+  /* ضعیف‌ترین عضو گروهِ موفق بیشترین شانس جهش را دارد */
+  var P=CFG.P, worst=-1, wf=-Infinity;
+  for(var i=0;i<P;i++) if(S.groups[i]===S.win && S.fit[i] > wf && i!==S.gBest){ wf=S.fit[i]; worst=i; }
+  if(worst < 0) worst = (S.gBest+1) % P;
+  var np = S.pos[worst].slice(), nb;
+  for(var tries=0; tries<4; tries++){
+    var trial = np.slice();
+    for(var j=0;j<d;j++){
+      var stepv = levyVec(R);
+      trial[j] = Math.max(-6, Math.min(6, trial[j] + stepv));
+    }
+    nb = binarize(trial, CFG.tf, R);
+    var flips = [];
+    for(var j2=0;j2<d;j2++) if(nb[j2] !== S.cand.bits[worst][j2]) flips.push(j2);
+    if(flips.length || tries===3){ np = trial; var fl2 = flips; break; }
+  }
+  var flips2 = [];
+  for(var j3=0;j3<d;j3++) if(nb[j3] !== S.cand.bits[worst][j3]) flips2.push(j3);
+  var c=0; for(var j4=0;j4<d;j4++) c += nb[j4];
+  if(!c){ nb[Math.floor(R()*d)] = 1; flips2.push(0); }
+  S.cand.bits[worst] = nb; S.cand.pos[worst] = np;
+  var ev = EV(nb); S.evals++;
+  S.cand.err[worst] = 1-ev.acc; S.cand.cnt[worst] = ev.cnt; S.cand.fit[worst] = fitness(ev);
+  S.levy = { i:worst, flips:flips2, fit:S.cand.fit[worst], prev:S.fit[worst] };
+}
+
+/* --- گام ۴: انتخاب و بستن تکرار --- */
+function doSelect(){
+  var P=CFG.P, acc=0, ref=0;
+  for(var i=0;i<P;i++){
+    if(S.cand.fit[i] < S.fit[i]){
+      S.bits[i] = S.cand.bits[i].slice(); S.pos[i] = S.cand.pos[i].slice();
+      S.fit[i] = S.cand.fit[i]; S.err[i] = S.cand.err[i]; S.cnt[i] = S.cand.cnt[i];
+      acc++;
+    } else ref++;
+  }
+  S.accept = acc; S.refuse = ref;
+  /* نخبه: بهترینِ تا‌به‌حال همیشه در جمعیت بماند */
+  var b = argmin(S.fit);
+  if(S.fit[b] < S.best.fit) S.best = { mask:S.bits[b].slice(), fit:S.fit[b], err:S.err[b], cnt:S.cnt[b], it:S.it+1 };
+  var have = false;
+  for(var q=0;q<P;q++) if(S.bits[q].join('') === S.best.mask.join('')) have = true;
+  if(!have){
+    var w = 0; for(var q2=1;q2<P;q2++) if(S.fit[q2] > S.fit[w]) w = q2;
+    S.bits[w] = S.best.mask.slice(); S.fit[w] = S.best.fit; S.err[w] = S.best.err; S.cnt[w] = S.best.cnt;
+  }
+  /* تنوع: میانگین فاصله همینگ جفت‌ها */
+  var tot=0, cnt=0;
+  for(var a=0;a<P;a++) for(var bb=a+1;bb<P;bb++){ tot += hd(S.bits[a], S.bits[bb]); cnt++; }
+  S.hist.push({ it:S.it+1, best:S.best.fit, mean:mean(S.fit), div:cnt?tot/cnt:0 });
+  S.it++;
+  if(S.it >= CFG.T) S.done = true;
+  computeGroups();
+}
+
+/* ---------- یک گام کامل ---------- */
+function stepOnce(){
+  if(!S || S.done) return false;
+  var ph = S.phase;
+  if(ph === 0){ computeGroups(); S.say = sayGroup(); }
+  else if(ph === 1){ doMove(); S.say = sayMove(); }
+  else if(ph === 2){ doEval(); S.say = sayEval(); }
+  else if(ph === 3){ doLevy(); S.say = sayLevy(); }
+  else { doSelect(); S.say = saySelect(); }
+  S.phase = ph + 1;
+  if(S.phase >= 5) S.phase = 0;
+  render();
+  if(S.done){ stopAuto(); showResult(); }
+  return true;
+}
+
+/* ---------- جمله‌های توضیح (با عددهای همین اجرا) ---------- */
+function sayGroup(){
+  var w=S.win, o=1-w;
+  return (w===0?'گروه اول':'گروه دوم')+' گروهِ موفق است: میانگین برازش <b>'+fx(S.gm[w],3)+'</b> در برابر <b>'
+    + (isFinite(S.gm[o])?fx(S.gm[o],3):'—') + '</b> · اندازه‌ها: '+fa(S.gCount[0])+' و '+fa(S.gCount[1])
+    + ' · نمایندهٔ گروه موفق پیشنهاد شمارهٔ <b>'+fa(S.gBest+1)+'</b> با برازش '+fx(S.fit[S.gBest],3)+' است.';
+}
+function sayMove(){
+  return 'حرکت با C = '+fx(CFG.C,1)+' به‌سوی پیشنهاد '+fa(S.gBest+1)+': <span class="am">'
+    + fa(S.changed)+' بیت</span> در '+fa(S.move.agents)+' پیشنهاد برگشت؛ بعد با تابع '+CFG.tf.toUpperCase()
+    + ' به بیت تبدیل شد.';
+}
+function sayEval(){
+  var b=argmin(S.cand.fit), n=0;
+  for(var i=0;i<CFG.P;i++) if(S.cand.fit[i] < S.fit[i]) n++;
+  return 'ارزیابی واقعی: '+fa(CFG.P)+' نامزد سنجیده شد (جمع '+fa(S.evals)+' ارزیابی تا این‌جا). بهترین نامزد: '
+    + fa(S.cand.cnt[b])+' ستون، دقت <b>'+fx(1-S.cand.err[b],3)+'</b>، برازش <b>'+fx(S.cand.fit[b],3)+'</b> · '
+    + fa(n)+' نامزد از وضعیت فعلی خودش بهتر است.';
+}
+function sayLevy(){
+  if(S.levy.none) return 'این تکرار جهش لوی نداشت (احتمال '+fx(CFG.pLevy,2)+' برآورده نشد) — پیشنهادها دست‌نخورده به مرحلهٔ انتخاب می‌روند.';
+  return 'جهش لوی روی پیشنهاد '+fa(S.levy.i+1)+': <span class="vi">'+fa(S.levy.flips.length)+' بیت</span> پرید؛ برازشش از '
+    + fx(S.levy.prev,3)+' به '+fx(S.levy.fit,3)+' رسید.';
+}
+function saySelect(){
+  return 'انتخاب حریصانه: <b>'+fa(S.accept)+'</b> پیشنهاد بهتر شد و '+fa(S.refuse)+' تا برگشت. بهترین تا این‌جا: '
+    + fa(S.best.cnt)+' ستون با دقت '+fx(1-S.best.err,3)+' و برازش <b>'+fx(S.best.fit,3)+'</b> (تکرار '+fa(S.it)+').';
+}
+
+/* =========================================================================
+   3. نمایش
+   ========================================================================= */
+var mxEl=$('#l2mx'), convEl=$('#l2conv'), scEl=$('#l2scatter'), sayEl=$('#l2say'), phEl=$('#l2phases'),
+    posEl=$('#l2pos'), resEl=$('#l2result');
+
+function render(){
+  if(!S) return;
+  $('#l2sit').textContent = fa(Math.min(S.it+1, CFG.T))+'/'+fa(CFG.T);
+  $('#l2sbf').textContent = fx(S.best.fit,3);
+  $('#l2sac').textContent = fx((1-S.best.err)*100,1)+'٪';
+  $('#l2ssz').textContent = fa(S.best.cnt)+'/'+fa(CFG.d);
+  $('#l2sdiv').textContent = fx(divergence(),1);
+  $('#l2sev').textContent = fa(S.evals);
+  $('#l2mxh').textContent = 'P='+fa(CFG.P)+' · d='+fa(CFG.d)+' · '+CFG.tf.toUpperCase();
+  renderMatrix();
+  renderConv();
+  renderScatter();
+  renderPhases();
+  sayEl.innerHTML = S.say;
+  posEl.innerHTML = (S.done ? 'پایان · ' : ('تکرار <b>'+fa(Math.min(S.it+1, CFG.T))+'</b> از '+fa(CFG.T)+' · گام <b>'+fa(S.phase+1)+'</b> از ۵ · ')) +
+    'برازش همهٔ ستون‌ها: '+fx(fitness(S.base),3)+' (دقت '+fx(S.base.acc*100,1)+'٪)';
+}
+
+function renderMatrix(){
+  var bits, flips, levy = -1, lbits = null;
+  if(S.phase >= 2 && S.cand){ bits = S.cand.bits; flips = S.cand.flips; }
+  else { bits = S.bits; flips = S.bits.map(function(){ return []; }); }
+  if(S.phase === 0 && S.move) flips = S.bits.map(function(){ return []; });
+  var fitArr = (S.phase>=2 && S.cand && S.cand.fit) ? S.cand.fit : S.fit;
+  var html='';
+  for(var i=0;i<CFG.P;i++){
+    var cls = 'l2-row' + (S.groups[i]===S.win ? ' win':'') + (i===S.gBest ? ' best':'');
+    html += '<div class="'+cls+'" data-i="'+i+'"><span class="l2-g"></span><span class="l2-bits">';
+    for(var j=0;j<CFG.d;j++){
+      var b = bits[i][j], c='l2-bit';
+      if(S.levy && !S.levy.none && i===S.levy.i && S.levy.flips.indexOf(j)>=0) c += ' levy';
+      else if(flips[i] && flips[i].indexOf(j)>=0) c += ' flip';
+      else if(b) c += ' one';
+      html += '<span class="'+c+'">'+(b? '۱':'۰')+'</span>';
+    }
+    html += '</span><span class="l2-bar"><i style="width:'+Math.round(100*(1-Math.min(1,fitArr[i])))+'%"></i></span>';
+    html += '<span class="l2-fv">'+Number(fitArr[i]).toFixed(2).replace('.','٫')+'</span></div>';
+  }
+  mxEl.innerHTML = html;
+}
+
+function axis(W,H,pad,ylab,ymax){
+  var g='';
+  for(var i=0;i<=4;i++){
+    var y = pad + (H-2*pad) * (1 - i/4);
+    g += '<line x1="'+pad+'" y1="'+y.toFixed(1)+'" x2="'+(W-6)+'" y2="'+y.toFixed(1)+'" stroke="currentColor" stroke-opacity=".12" stroke-width="1"/>';
+    g += '<text x="'+(pad-4)+'" y="'+(y+3).toFixed(1)+'" font-size="7" fill="currentColor" fill-opacity=".45" text-anchor="end">'+(ymax*i/4).toFixed(2).replace('.','٫')+'</text>';
+  }
+  return g;
+}
+
+function renderConv(){
+  var W=520, H=132, pad=18, T=CFG.T, hist=S.hist;
+  var ymax = Math.min(1, Math.max(0.35, fitness(S.base)*1.18));
+  for(var q=1;q<hist.length;q++) ymax = Math.max(ymax, Math.min(1, hist[q].mean*1.15));
+  var g = axis(W,H,pad,'f',ymax);
+  /* x labels */
+  for(var i=0;i<=4;i++){
+    var x = pad + (W-pad-8)*(i/4);
+    g += '<text x="'+x.toFixed(1)+'" y="'+(H-3)+'" font-size="7" fill="currentColor" fill-opacity=".45" text-anchor="middle">'+fa(Math.round(T*i/4))+'</text>';
+  }
+  function pt(i,v){ return [pad + (W-pad-8)*(i/T), pad + (H-2*pad)*(1-Math.min(1,v/ymax))]; }
+  if(hist.length){
+    var pm=[], pb=[];
+    for(var k=0;k<hist.length;k++){
+      var m=pt(hist[k].it, hist[k].mean), b=pt(hist[k].it, hist[k].best);
+      pm.push(m[0].toFixed(1)+','+m[1].toFixed(1)); pb.push(b[0].toFixed(1)+','+b[1].toFixed(1));
+    }
+    g += '<polyline points="'+pm.join(' ')+'" fill="none" stroke="var(--ax)" stroke-width="1.6" stroke-opacity=".8" vector-effect="non-scaling-stroke"/>';
+    g += '<polyline points="'+pb.join(' ')+'" fill="none" stroke="var(--teal)" stroke-width="2.2" vector-effect="non-scaling-stroke"/>';
+    var lb = pt(hist[hist.length-1].it, hist[hist.length-1].best);
+    g += '<circle cx="'+lb[0].toFixed(1)+'" cy="'+lb[1].toFixed(1)+'" r="3" fill="var(--teal)"/>';
+  }
+  /* baseline (all features) */
+  var yb = pt(0, fitness(S.base));
+  g += '<line x1="'+pad+'" y1="'+yb[1].toFixed(1)+'" x2="'+(W-8)+'" y2="'+yb[1].toFixed(1)+'" stroke="var(--rose)" stroke-opacity=".55" stroke-dasharray="4 3" stroke-width="1"/>';
+  g += '<text x="'+(W-10)+'" y="'+(yb[1]-3).toFixed(1)+'" font-size="7" fill="var(--rose)" text-anchor="end">همهٔ ستون‌ها</text>';
+  g += '<text x="'+pad+'" y="'+(pad-6)+'" font-size="7.5" fill="var(--teal)">بهترین</text>';
+  g += '<text x="'+(pad+40)+'" y="'+(pad-6)+'" font-size="7.5" fill="currentColor" fill-opacity=".5">میانگین جمعیت</text>';
+  convEl.innerHTML = g;
+}
+
+function renderScatter(){
+  var W=520, H=150, pad=20, d=CFG.d;
+  var emax = 0.08;
+  for(var q=0;q<S.err.length;q++) emax = Math.max(emax, S.err[q]);
+  var bits = (S.phase>=2 && S.cand) ? S.cand.bits : S.bits;
+  var err = (S.phase>=2 && S.cand && S.cand.err) ? S.cand.err : S.err;
+  var cnt = (S.phase>=2 && S.cand && S.cand.cnt) ? S.cand.cnt : S.cnt;
+  var g = axis(W,H,pad,'e',emax);
+  for(var t=0;t<=4;t++){
+    var x = pad + (W-pad-8)*(t/4);
+    g += '<text x="'+x.toFixed(1)+'" y="'+(H-3)+'" font-size="7" fill="currentColor" fill-opacity=".45" text-anchor="middle">'+fa(Math.round(d*t/4))+'</text>';
+  }
+  g += '<text x="'+(W-8)+'" y="'+(H-12)+'" font-size="7.5" fill="currentColor" fill-opacity=".45" text-anchor="end">تعداد ستون‌های انتخاب‌شده →</text>';
+  for(var i=CFG.P-1;i>=0;i--){
+    if(i===S.gBest) continue;
+    var cx = pad + (W-pad-8)*(Math.max(0,cnt[i])/d);
+    var cy = pad + (H-2*pad)*(1-Math.min(1,err[i]/emax));
+    var col = (S.groups[i]===S.win) ? 'var(--green)' : 'var(--ax)';
+    g += '<circle cx="'+cx.toFixed(1)+'" cy="'+cy.toFixed(1)+'" r="3.4" fill="'+col+'" fill-opacity=".62"/>';
+  }
+  if(S.gBest>=0){
+    var bx0 = pad + (W-pad-8)*(Math.max(0,cnt[S.gBest])/d);
+    var by0 = pad + (H-2*pad)*(1-Math.min(1,err[S.gBest]/emax));
+    g += '<circle cx="'+bx0.toFixed(1)+'" cy="'+by0.toFixed(1)+'" r="4.6" fill="var(--amber)" fill-opacity=".95" stroke="#fff" stroke-opacity=".5" stroke-width="1"/>';
+  }
+  /* بهترین تا‌به‌حال */
+  var bx = pad + (W-pad-8)*(S.best.cnt/d), by = pad + (H-2*pad)*(1-Math.min(1,S.best.err/emax));
+  g += '<rect x="'+(bx-4).toFixed(1)+'" y="'+(by-4).toFixed(1)+'" width="8" height="8" fill="none" stroke="var(--teal)" stroke-width="1.4" transform="rotate(45 '+bx.toFixed(1)+' '+by.toFixed(1)+')"/>';
+  g += '<text x="'+pad+'" y="'+(pad-7)+'" font-size="7.5" fill="currentColor" fill-opacity=".5">خطا ↓ · اندازه →</text>';
+  g += '<text x="'+(W-8)+'" y="'+(pad+8)+'" font-size="7" fill="var(--teal)" text-anchor="end">◆ بهترین تا این‌جا</text>';
+  scEl.innerHTML = g;
+}
+
+function renderPhases(){
+  var h='';
+  for(var i=0;i<PHASES.length;i++){
+    var c = S.done ? 'l2-ph done' : ('l2-ph' + (i===S.phase?' on':'') + (i<S.phase?' done':''));
+    h += '<span class="'+c+'" title="'+PHASES[i].d+'">'+fa(i+1)+' · '+PHASES[i].k+'</span>';
+  }
+  phEl.innerHTML = h;
+  var st = $('#l2stepBtn'), au = $('#l2autoBtn'), en = $('#l2endBtn');
+  st.disabled = au.disabled = en.disabled = !!S.done;
+  st.textContent = S.done ? 'اجرا تمام شد ✓' : 'گام بعد ←';
+  if(S.done){ au.textContent = 'اجرای خودکار'; }
+}
+
+/* ---------- نتیجه ---------- */
+function showResult(){
+  var d=CFG.d, best=S.best, hit=0, fp=0, fn=0;
+  for(var j=0;j<d;j++){
+    var t = j < D.m ? 1 : 0;
+    if(best.mask[j] && t) hit++;
+    else if(best.mask[j] && !t) fp++;
+    else if(!best.mask[j] && t) fn++;
+  }
+  function cell(k,v,cls){ return '<div class="rc '+(cls||'')+'"><span>'+k+'</span><b>'+v+'</b></div>'; }
+  var diff = (fp||fn) ? ((fp? fa(fp)+' ستون اضافه':'') + (fp&&fn?' · ':'') + (fn? fa(fn)+' ستون جاافتاده':'')) : 'بی‌اضافه و بی‌کم';
+  resEl.innerHTML =
+    '<h4>نتیجهٔ همین اجرا · '+PRESETS[CFG.preset].name+'</h4>'+
+    '<div class="rgrid">'+
+      cell('زیرمجموعهٔ برگزیده', '<code>'+best.mask.join('')+'</code>', 'wide')+
+      cell('دقت', fx((1-best.err)*100,1)+'٪')+
+      cell('اندازه', fa(best.cnt)+' از '+fa(d))+
+      cell('برازش', fx(best.fit,3))+
+      cell('کشف در تکرار', fa(best.it))+
+      cell('همهٔ ستون‌ها', fx(S.base.acc*100,1)+'٪ · برازش '+fx(fitness(S.base),3))+
+      cell('ارزیابی‌های KNN', fa(S.evals))+
+      cell('ستون آگاهانه در داده', fa(D.m))+
+      cell('از پاسخ کلید پیدا شد', fa(hit)+' از '+fa(D.m))+
+      cell('اختلاف با پاسخ کلید', diff)+
+    '</div>'+
+    '<p style="margin:4px 0 0;font-size:10.5px" class="l2-dim">عددها از اجرای واقعی همین صفحه روی دادهٔ ساختگیِ خودش آمده‌اند؛ '+
+      'با تغییر دانه یا پارامترها نتیجه هم عوض می‌شود — نکتهٔ «ناهزینه‌ای ناهار آزاد».</p>';
+  resEl.hidden = false;
+  fitActive();
+}
+
+/* =========================================================================
+   4. کنترل‌ها
+   ========================================================================= */
+function stopAuto(){ auto=false; if(timer){ clearInterval(timer); timer=null; } $('#l2autoBtn').textContent='اجرای خودکار'; }
+
+$('#l2runBtn').addEventListener('click', function(){ newRun(); });
+$('#l2stepBtn').addEventListener('click', function(){ if(auto) stopAuto(); stepOnce(); });
+$('#l2autoBtn').addEventListener('click', function(){
+  if(auto){ stopAuto(); return; }
+  auto = true; $('#l2autoBtn').textContent='توقف';
+  var sp = +$('#l2speed').value, ms = Math.max(60, 620 - sp*58);
+  timer = setInterval(function(){ if(!stepOnce()) stopAuto(); }, ms);
+});
+$('#l2speed').addEventListener('input', function(){
+  if(auto){ stopAuto(); $('#l2autoBtn').click(); }
+});
+$('#l2endBtn').addEventListener('click', function(){
+  stopAuto();
+  var guard = 0;
+  (function run(){
+    if(!S || S.done || guard++ > 5000) return;
+    stepOnce();
+    setTimeout(run, 6);
+  })();
+});
+$('#l2resetBtn').addEventListener('click', function(){ reset(true); });
+
+function reset(showSetup){
+  stopAuto();
+  resEl.hidden = true; resEl.innerHTML='';
+  if(showSetup){ RUN.hidden = true; SETUP.hidden = false; started = false; S = null; renderPreview(); fitActive(); }
+}
+
+/* وقتی صفحه دوباره دیده شود اندازه‌گیری درست باشد */
+window.addEventListener('resize', function(){ if(started) fitActive(); });
+
+renderLegend();
+syncLabels();
+
+/* hook تست */
+window.__LAB2__ = {
+  run:function(cfg){ if(cfg){ /* اعمال روی کنترل‌ها */ } newRun(); return S; },
+  step:function(n){ for(var i=0;i<(n||1);i++) stepOnce(); return S; },
+  all:function(){ var g=0; while(S && !S.done && g++<5000) stepOnce(); return S; },
+  state:function(){ return S; },
+  cfg:function(){ return CFG; },
+  data:function(){ return D; },
+  truth:function(){ return D ? D.m : 0; }
+};
+})();
+
+// ==/LAB2:JS==
 </script>
 
 <!-- ============ AUTO-PRESENTATION LAYER ============ -->
@@ -2385,11 +3333,35 @@ window.__TOUR_AUDIO__ = [
   var seekTok = 0;   /* invalidates deferred seeks when the chapter changes underneath them */
   audio.preload = 'auto';
 
-  var S = { on:false, paused:false, ch:-1, sent:-1, fired:{}, useTimer:false, t0:0, raf:0, t:0, q:[], busy:false, lastAct:0, rest:{x:0,y:0}, curSlide:-1, userNav:false, navigating:false };
+  var S = { on:false, paused:false, ch:-1, sent:-1, fired:{}, useTimer:false, t0:0, raf:0, t:0, q:[], busy:false, lastAct:0, rest:{x:0,y:0}, curSlide:-1, pausedSeen:-1, userNav:false, navigating:false };
 
   function fa(n){ return String(n).replace(/[0-9]/g, function(d){ return '۰۱۲۳۴۵۶۷۸۹'[+d]; }); }
   function $$(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); }
   function refit(){ requestAnimationFrame(function(){ window.dispatchEvent(new Event('resize')); }); }
+  /* a page change the tour makes itself must not be mistaken for the reader's */
+  function goTour(i){
+    if(!window.goTo) return;
+    S.selfUntil = performance.now() + 900;
+    window.goTo(i);
+  }
+
+  /* آخرین اسلایدی که روایت دارد؛ بعد از آن (آزمایشگاه تعاملی) روایت ساکت می‌شود */
+  function narrLast(){
+    var last = 0;
+    for(var i=0;i<T.length;i++){
+      var sl = T[i].slides || [];
+      for(var k=0;k<sl.length;k++) if(sl[k] > last) last = sl[k];
+    }
+    return last;
+  }
+  var NARR_LAST = narrLast();
+
+  function outOfNarr(){
+    cTitle.textContent = 'آزمایشگاه واقعی';
+    cNum.innerHTML = '<span dir="ltr">' + fa(T.length) + ' / ' + fa(T.length) + '</span>';
+    setSentence('روایت این‌جا متوقف می‌شود؛ اجرای آزمایشگاه را خودتان گام‌به‌گام کنترل می‌کنید.');
+  }
+
   function curSlide(){
     var all = $$('.slide');
     return all.indexOf(document.querySelector('.slide.active'));
@@ -2451,7 +3423,19 @@ window.__TOUR_AUDIO__ = [
   function flash(el, ms){ box(el, 'tring tflash', 3, ms); }
 
   function park(cb){
+    S.anchor = null;
     moveTo(window.innerWidth * 0.52, window.innerHeight * 0.56, 420, cb);
+  }
+  /* the hand steps into whatever page is on screen, so it never rests on the
+     page we have just left */
+  function enterSlide(){
+    var act = document.querySelector('.slide.active');
+    if(!act) return;
+    var inner = act.querySelector('.slide-inner') || act;
+    var r = inner.getBoundingClientRect();
+    if(r.width < 20 || r.height < 20) return;
+    S.anchor = null;
+    moveTo(r.left + r.width * 0.5, r.top + r.height * 0.45, 520);
   }
 
   /* ---------- action executor ---------- */
@@ -2461,8 +3445,8 @@ window.__TOUR_AUDIO__ = [
     if(a.type === 'slide'){
       park();
       setTimeout(function(){
-        if(window.goTo) window.goTo(a.index);
-        setTimeout(done, 620);
+        goTour(a.index);
+        setTimeout(function(){ enterSlide(); done(); }, 420);
       }, 300);
       return;
     }
@@ -2473,11 +3457,14 @@ window.__TOUR_AUDIO__ = [
       if(!visible(el)){ if(!a._r){ a._r = 1; setTimeout(function(){ exec(a, done); }, 700); return; } done(); return; }
       var r = el.getBoundingClientRect();
       if(r.width < 2 || r.height < 2){ done(); return; }
+      S.anchor = el;
       var x = r.left + r.width/2, y = r.top + r.height/2;
       moveTo(x, y, 560, function(){
         press();
         setTimeout(function(){
           ripple(x, y);
+          /* a synthetic click is ours, even when it happens to turn the page */
+          S.selfUntil = performance.now() + 900;
           try{ el.click(); }catch(e){}
           flash(el, 900);
           setTimeout(done, 240);
@@ -2492,6 +3479,7 @@ window.__TOUR_AUDIO__ = [
       if(!visible(pe)){ if(!a._r){ a._r = 1; setTimeout(function(){ exec(a, done); }, 700); return; } done(); return; }
       var pr2 = pe.getBoundingClientRect();
       if(pr2.width < 2 || pr2.height < 2){ done(); return; }
+      S.anchor = pe;
       var px2 = pr2.left + pr2.width * 0.5, py2 = pr2.top + pr2.height * 0.5;
       moveTo(px2, py2, 520, function(){
         ring(pe, a.ms || 2100);
@@ -2501,6 +3489,7 @@ window.__TOUR_AUDIO__ = [
     }
 
     if(a.type === 'drag'){
+      S.selfUntil = performance.now() + 1400;
       var sp = pick(a.sel, a.nth);
       if(!sp){ done(); return; }
       if(!visible(sp)){ if(!a._r){ a._r = 1; setTimeout(function(){ exec(a, done); }, 700); return; } done(); return; }
@@ -2514,6 +3503,7 @@ window.__TOUR_AUDIO__ = [
         if(rtl) k = 1 - k;
         return rr.left + Math.max(0, Math.min(1, k)) * rr.width;
       }
+      S.anchor = sp;
       var yy = rr.top + rr.height / 2;
       moveTo(xOf(v0), yy, 560, function(){
         press();
@@ -2618,7 +3608,7 @@ window.__TOUR_AUDIO__ = [
         });
       } else c.done = false;
     });
-    if(window.goTo && curSlide() !== last) window.goTo(last);
+    if(curSlide() !== last) goTour(last);
   }
   function dbg(){ try{ if(!window.__dbg) window.__dbg = []; if(window.__dbg.length > 240) window.__dbg.shift(); window.__dbg.push([Math.round(performance.now())].concat([].slice.call(arguments))); }catch(e){} }
   /* ---------- sentence stepping also moves the pointer ---------- */
@@ -2729,8 +3719,14 @@ window.__TOUR_AUDIO__ = [
        synthetic clicks must never look like one. */
     var act = curSlide();
     if(act !== S.curSlide){
+      var mine = performance.now() < (S.selfUntil || 0);
       S.curSlide = act;
-      if(S.userNav){ S.userNav = false; resyncToSlide(act); }
+      if(!mine && act > NARR_LAST){ pause(); outOfNarr(); return; }
+      if(!mine){
+        /* the reader moved (dots, keys, pager, wheel, swipe): go where they are */
+        S.userNav = false;
+        resyncToSlide(act);
+      } else if(S.anchor && !visible(S.anchor)) enterSlide();
     }
 
     var B = bounds(ch), idx = 0;
@@ -2754,7 +3750,7 @@ window.__TOUR_AUDIO__ = [
           if(!window.goTo) return;
           var target = (x.type === 'slide') ? x.index : x.slide;
           if(target === undefined) return;
-          window.goTo(target);
+          goTour(target);
         });
       } else {
         enqueue(c.acts);
@@ -2786,7 +3782,7 @@ window.__TOUR_AUDIO__ = [
     setSentence('');
     if(typeof fromLine !== 'number' && ch.slides && ch.slides.length && curSlide() !== ch.slides[0] && window.goTo){
       park();
-      setTimeout(function(){ window.goTo(ch.slides[0]); }, 380);
+      setTimeout(function(){ goTour(ch.slides[0]); }, 380);
     }
 
     seekTok++;
@@ -2839,6 +3835,48 @@ window.__TOUR_AUDIO__ = [
     if(tx.textContent !== want) label(want, ICON_PLAY, '');
   }
 
+  /* the deck asks before it lets the reader turn a page */
+  /* the reader may turn pages at any time, even mid-narration; the voice follows
+     them to whatever page they land on (see the loop's resync below). */
+  window.__tourNavLocked = function(){ return false; };
+  window.__tourUserNav = function(){ if(S.on && S.paused) S.userNav = true; };
+  var toast = null, toastT = 0;
+  window.__tourBlocked = function(){
+    if(!toast){
+      toast = document.createElement('div');
+      toast.id = 'tnav';
+      toast.textContent = 'در حال پخش روایت — برای ورق‌زدن دستی، اول توقف موقت را بزنید';
+      document.body.appendChild(toast);
+    }
+    if(performance.now() - toastT < 900) return;
+    toastT = performance.now();
+    toast.classList.add('on');
+    clearTimeout(toast._t);
+    toast._t = setTimeout(function(){ toast.classList.remove('on'); }, 2600);
+  };
+
+  /* while paused the timeline is frozen, but the reader may still turn pages:
+     the hand must not be left pointing at the page that just went away */
+  setInterval(function(){
+    if(!S.on || !S.paused) return;
+    var act = curSlide();
+    if(act !== S.pausedSeen){
+      S.pausedSeen = act; enterSlide();
+      if(act > NARR_LAST) outOfNarr(); else previewSlide(act);
+    }
+  }, 260);
+
+  /* while parked on another page the caption previews where the voice will
+     pick up, so it never looks like the tour is still talking about the page before */
+  function previewSlide(N){
+    var i = chapterForSlide(N);
+    if(i === null || i === undefined || !T[i]) return;
+    var k = lineForSlide(i, N), ch = T[i];
+    cTitle.textContent = ch.title;
+    cNum.innerHTML = '<span dir="ltr">' + fa(i + 1) + ' / ' + fa(T.length) + '</span>';
+    if(typeof k === 'number') setSentence(ch.sentences[k] || '');
+  }
+
   function start(){
     if(S.on) return;
     hideWelcome();
@@ -2863,6 +3901,7 @@ window.__TOUR_AUDIO__ = [
   }
 
   function pause(){
+    S.pausedSeen = curSlide();
     if(!S.on || S.paused) return;
     S.paused = true;
     document.body.classList.add('tour-paused');
@@ -2983,14 +4022,16 @@ window.__TOUR_AUDIO__ = [
     if(!S.on || !ev.target || !ev.target.closest) return;
     if(ev.target.closest('#tourPlay,#tcap')) return;
     /* moving around the deck is allowed: the narration follows the reader */
-    if(ev.target.closest('.pager,#dots')){ S.userNav = true; return; }
+    if(ev.target.closest('.pager,#dots')){ if(S.paused) S.userNav = true; return; }
     pause();
   }, true);
 
   document.addEventListener('keydown', function(ev){
     var k = ev.key;
-    if(k === 'ArrowLeft' || k === 'ArrowRight' || k === 'ArrowUp' || k === 'ArrowDown' ||
-       k === ' ' || k === 'PageUp' || k === 'PageDown' || k === 'Enter' || k === 'Home' || k === 'End') S.userNav = true;
+    /* only a move the deck actually honours counts as the reader's navigation */
+    var navKey = (k === 'ArrowLeft' || k === 'ArrowRight' || k === 'ArrowUp' || k === 'ArrowDown' ||
+       k === ' ' || k === 'PageUp' || k === 'PageDown' || k === 'Enter' || k === 'Home' || k === 'End');
+    if(navKey && (!S.on || S.paused)) S.userNav = true;
     if(k === 'p' || k === 'P'){ ev.preventDefault(); if(!S.on) start(); else if(S.paused) resume(); else pause(); return; }
     if(k === 'Escape' && S.on){ ev.preventDefault(); stop(); return; }
     if(k === ',' || k === '،'){ if(S.on){ ev.preventDefault(); step(-1); } return; }
@@ -3011,5 +4052,5 @@ window.__TOUR_AUDIO__ = [
 })();
 
 </script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a7102bd4afe38d9e',t:'MTc5ODQ1Njc3OA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a7102bd4afe38d9e',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a7107b795f84f319',t:'MTc5ODQ2MDA0MQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a7107b795f84f319',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
